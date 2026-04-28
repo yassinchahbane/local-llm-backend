@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+venv/
+.env
+
+# Vector Database (large files)
+vector_db/
+
+# Uploaded documents
+documents/*.pdf
+documents/*.docx
+documents/*.txt
+!documents/.gitkeep
+
+# Ollama models (huge files)
+*.ollama/
+
+# IDE
+.vscode/
+.idea/
